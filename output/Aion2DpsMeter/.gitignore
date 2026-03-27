@@ -1,0 +1,16 @@
+# Build outputs
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# NuGet
+packages/
+*.nupkg
+
+# Snapshot files
+snapshots/
+
+# Settings (contains user-specific data)
+settings.ini
